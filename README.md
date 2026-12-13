@@ -15,13 +15,10 @@ After removing rows without a customer ID and returned or cancelled orders (nega
 ## Project structure
 
 ```
-notebooks/
-  01_mapreduce_revenue_by_country.ipynb   # RDD MapReduce: total revenue per country
-  02_spark_sql_customer_queries.ipynb     # Spark SQL: high-value customers, order value by country
-  03_rfm_segmentation_kmeans.ipynb        # RFM features + K-Means customer segmentation
-  04_churn_classification_logreg.ipynb    # Churn classification with logistic regression
-report/
-  Term_Project_Report.pdf                 # Full project report
+01_mapreduce_revenue_by_country.ipynb   # RDD MapReduce: total revenue per country
+02_spark_sql_customer_queries.ipynb     # Spark SQL: high-value customers, order value by country
+03_rfm_segmentation_kmeans.ipynb        # RFM features + K-Means customer segmentation
+04_churn_classification_logreg.ipynb    # Churn classification with logistic regression
 ```
 
 ## Pipeline and results
@@ -66,13 +63,13 @@ The notebook also includes the ROC curve, the confusion matrix, the model coeffi
    ```bash
    pip install -r requirements.txt
    ```
-2. Download the dataset from UCI, convert it to CSV and save it as `online_retail.csv` **in the `notebooks/` folder** (the notebooks read it from their own folder).
+2. Download the dataset from UCI, convert it to CSV and save it as `online_retail.csv` **in the same folder as the notebooks** (the notebooks read it from their own folder).
 3. Start Jupyter and run the notebooks in order:
    ```bash
-   jupyter notebook notebooks/
+   jupyter notebook
    ```
 
-> Note: Code comments and some printed outputs in the notebooks are in Turkish. The full English explanation is in the [project report](report/Term_Project_Report.pdf).
+> Note: Code comments and some printed outputs in the notebooks are in Turkish.
 
 ## Author
 
